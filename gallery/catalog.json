@@ -1,7 +1,59 @@
 {
-  "generatedAt": "2026-12-04T22:11:27+00:00",
+  "generatedAt": "2026-12-04T22:50:16+00:00",
   "status": "published",
   "items": [
+    {
+      "id": "met_364879",
+      "category": "nature",
+      "title": "Landscape with a House near a Bridge over a River",
+      "previewURL": "https://images.metmuseum.org/CRDImages/dp/original/DP800482.jpg",
+      "fullURL": "https://images.metmuseum.org/CRDImages/dp/original/DP800482.jpg",
+      "sourceURL": "https://www.metmuseum.org/art/collection/search/364879",
+      "author": "Albert Meyeringh",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceName": "The Met Open Access",
+      "addedAt": "2026-12-04T22:46:51+00:00"
+    },
+    {
+      "id": "met_388391",
+      "category": "nature",
+      "title": "Landscape with Trees and Figures",
+      "previewURL": "https://images.metmuseum.org/CRDImages/dp/original/DP836274.jpg",
+      "fullURL": "https://images.metmuseum.org/CRDImages/dp/original/DP836274.jpg",
+      "sourceURL": "https://www.metmuseum.org/art/collection/search/388391",
+      "author": "Herman van Swanevelt",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceName": "The Met Open Access",
+      "addedAt": "2026-12-04T22:46:51+00:00"
+    },
+    {
+      "id": "met_340934",
+      "category": "nature",
+      "title": "Design for a Fountain with River Gods and Nymphs",
+      "previewURL": "https://images.metmuseum.org/CRDImages/dp/original/DP860364.jpg",
+      "fullURL": "https://images.metmuseum.org/CRDImages/dp/original/DP860364.jpg",
+      "sourceURL": "https://www.metmuseum.org/art/collection/search/340934",
+      "author": "Giorgio Vasari",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceName": "The Met Open Access",
+      "addedAt": "2026-12-04T22:46:51+00:00"
+    },
+    {
+      "id": "met_423214",
+      "category": "nature",
+      "title": "Rocky Landscape with Antique Buildings",
+      "previewURL": "https://images.metmuseum.org/CRDImages/dp/original/MM65724.jpg",
+      "fullURL": "https://images.metmuseum.org/CRDImages/dp/original/MM65724.jpg",
+      "sourceURL": "https://www.metmuseum.org/art/collection/search/423214",
+      "author": "Johann Sadeler I",
+      "license": "CC0 1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceName": "The Met Open Access",
+      "addedAt": "2026-12-04T22:46:51+00:00"
+    },
     {
       "id": "nasa_GSFC_20171208_Archive_e000148",
       "category": "space",
